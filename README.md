@@ -1,4 +1,4 @@
-
+[![CI](https://github.com/HesamQorbani/lending-protocol-risk-engine/workflows/CI/badge.svg)](https://github.com/HesamQorbani/lending-protocol-risk-engine/actions/workflows/test.yml)
 # Lending Protocol Risk Engine
 
 An educational DeFi lending protocol built with Solidity and Foundry, focused on lending accounting, collateral risk evaluation, interest accrual, and invariant-driven testing.
