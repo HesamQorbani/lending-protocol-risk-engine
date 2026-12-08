@@ -1,0 +1,19 @@
+
+# Foundry build artifacts
+cache/
+out/
+
+# Local logs and temporary development files
+.logs/
+.ignore/
+coverage-debug.txt
+
+# Broadcast artifacts
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
